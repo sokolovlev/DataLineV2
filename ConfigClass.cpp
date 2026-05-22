@@ -49,3 +49,25 @@ void ConfigClass::maxFileParts()
 {
     value = ((ramLmt / 1024) - 3072) / (8.3);      // max value of files
 }
+
+/*leftRight ConfigClass::takeLeftRight(std::istream& file)
+{
+    uint64_t bytes = 0.8 * ramLmt;
+    std::vector<char> buffer;
+
+    if (file.read(buffer.data(), bytes))
+    {
+        buffer
+
+    }
+    else
+    {
+        size_t bytes_readed = file.gcount();
+        buffer.resize(bytes_readed);
+
+    }
+
+
+
+
+}*/

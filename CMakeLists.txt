@@ -15,8 +15,11 @@ add_executable(DataLine main.cpp
         MergeSortedClass.h
         ConfigClass.cpp
         ConfigClass.h
-        "techOps.h"
+        techOps.h
         techOps.cpp
+        container.h
+        NewReaderClass.cpp
+        NewReaderClass.h
         #test.cpp
 )
 

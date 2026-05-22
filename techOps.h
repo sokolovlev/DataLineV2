@@ -48,10 +48,10 @@ namespace techOps
 
 
     //paths
-    inline constexpr std::string inputDir = "input";
-    inline constexpr std::string techDir = "tech";
-    inline constexpr std::string outputDir = "output";
-    inline const std::string kConfigPath = "input/config.csv";
+    const std::string inputDir = "input";
+    const std::string techDir = "tech";
+    const std::string outputDir = "output";
+    const std::string kConfigPath = "input/config.csv";
 
 }
 

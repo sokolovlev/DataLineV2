@@ -8,9 +8,16 @@
 #include <vector>
 #include <filesystem>
 #include "techOps.h"
+#include <fstream>
 
 namespace fs = std::filesystem;
 namespace chrn = std::chrono;
+
+struct leftRight
+{
+    uint64_t left;
+    uint64_t right;
+};
 
 class ConfigClass
 {
@@ -28,8 +35,13 @@ private:
     uint64_t bufSz;
     uint64_t value;
 
+    leftRight leftRightVal;
+
+
     void calcBufSz();
     void maxFileParts();
+    leftRight takeLeftRight(std::istream& file);
+
 public:
     ConfigClass(const std::vector<uint64_t>& params,
                 const fs::path& inputName,
