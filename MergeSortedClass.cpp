@@ -7,7 +7,7 @@
 MergeSortedClass::MergeSortedClass(const ConfigClass& config)
             : inName(config.getInName())
             , outName(config.getOutName())
-            , bufSz(config.getBufSz())
+            , bufSz(config.getBufSize())
             , success(false)
 
             , READ_TIME(config.getRTime())

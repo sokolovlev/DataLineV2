@@ -32,7 +32,8 @@ private:
     const chrn::milliseconds longMoveT;  //Ms    relocate for x positions (x > 1)
 
     uint64_t ramLmt;                     //MB
-    uint64_t bufSz;
+    size_t bufSize;
+    size_t boxSize;
     uint64_t value;
 
     leftRight leftRightVal;
@@ -50,7 +51,8 @@ public:
     [[nodiscard]] fs::path getInName() const {return inName;}
     [[nodiscard]] fs::path getOutName() const {return outName;}
 
-    [[nodiscard]] uint64_t getBufSz() const {return bufSz;}
+    [[nodiscard]] size_t getBufSize() const {return bufSize;}
+    [[nodiscard]] size_t getBoxSize() const {return boxSize;}
     [[nodiscard]] chrn::milliseconds getRTime() const {return readT;}        //Ms
     [[nodiscard]] chrn::milliseconds getWTime() const {return writeT;}       //Ms
 

@@ -13,7 +13,7 @@ ManagerClass::ManagerClass(const ConfigClass& configLink)
             , inName(config.getInName())
 
             , ramLmt(config.getRamLmt())
-            , bufSz(config.getBufSz())
+            , bufSz(config.getBufSize())
 
 {setLimit(ramLmt);}
 

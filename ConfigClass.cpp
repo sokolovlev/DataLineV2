@@ -18,7 +18,7 @@ ConfigClass::ConfigClass(const std::vector<uint64_t>& params,
         , longMoveT(chrn::milliseconds(params[3]))
 
         , ramLmt(params[4] * 1024 * 1024)
-        , bufSz(0)
+        , bufSize(0)
         , value(0)
 
 {
@@ -36,13 +36,13 @@ void ConfigClass::calcBufSz()
         exit(1);
     }
     else if (ramLmt < techOps::kMid)
-        bufSz = 0.26 * ramLmt  / techOps::kSizeULL;
+        bufSize = 0.26 * ramLmt  / techOps::kSizeULL;
     else if (ramLmt < techOps::kHigh)
-        bufSz = 0.45 * ramLmt  / techOps::kSizeULL;
+        bufSize = 0.45 * ramLmt  / techOps::kSizeULL;
     else if (ramLmt < techOps::kExtrm)
-        bufSz = 0.56 * ramLmt  / techOps::kSizeULL;
+        bufSize = 0.56 * ramLmt  / techOps::kSizeULL;
     else
-        bufSz = 0.68 * ramLmt  / techOps::kSizeULL;
+        bufSize = 0.68 * ramLmt  / techOps::kSizeULL;
 }
 
 void ConfigClass::maxFileParts()
